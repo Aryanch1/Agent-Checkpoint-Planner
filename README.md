@@ -1,2 +1,7 @@
-# Agent-Checkpoint-Planner
-Design checkpoint plans for long-running AI agents, deciding what state to save, when to pause for human review, how to resume safely, and how to recover from failed steps without repeating completed work.
+# Agent Checkpoint Planner
+
+Author: Aryanmouli Cherupalli
+
+Plans checkpoints in a long agent run so work can pause, resume, and be audited without restarting from zero.
+
+This skill is part of the Daily Skills Pack 2026-12-13 by Aryanmouli Cherupalli. It is sold for personal use only under the license in LICENSE.txt.
